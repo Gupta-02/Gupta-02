@@ -1,10 +1,13 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=90&section=header" width="100%"/>
 
 <p align="center">
-  <img src="https://dummyimage.com/500x80/000/fff&text=Sai Prathyun Gupta+C" alt="C Sai Prathyun Gupta" />
-</p>
+ 
 
-<h3 align="center">AI Enthusiast |Open Source Contributor | Lifelong Learner</h3>
+
+
+
+<img width="1440" height="1080" alt="git-wrapped-Gupta-02-2026-og-wide" src="https://github.com/user-attachments/assets/79739ae9-c118-4de2-8028-bcc3bc888a5b" />
+
 
 
 
@@ -67,15 +70,7 @@
 <h1 align="center"></h1>
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="900"> 
   
-### 📈 Contribution Graph:
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100vw">
-
-<div align="center">
-  <img width="100%" 
-       src="https://github-readme-activity-graph.vercel.app/graph?username=Gupta-02&custom_title=My%20Contribution%20Graph&bg_color=0D1117&color=F85D7F&line=F8D866&point=FFFFFF&area_color=F85D7F30&title_color=F85D7F&area=true&hide_border=true&radius=16" 
-       alt="C Sai Prathyun Gupra GitHub Activity Graph"/>
-</div>
 
 
 <div align="center">
